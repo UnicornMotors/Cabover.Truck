@@ -1,1 +1,1 @@
-- [](https://youtu.be/yuqkml8Kckw)
+- [Why European Trucks Don't Need to Idle All Night But American Trucks Do](https://youtu.be/yuqkml8Kckw)
